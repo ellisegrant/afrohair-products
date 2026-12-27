@@ -4,6 +4,7 @@ const POINTS = [
   { title: "Verified Authentic", desc: "sourced from trusted suppliers, checked before every sale." },
   { title: "Real Support", desc: "message us anytime with questions about usage or your hair journey." },
   { title: "Discreet Delivery", desc: "your order arrives safely and privately, nationwide." },
+  { title: "Wholesale Welcome", desc: "discounted box pricing available for resellers, salons, and bulk buyers." },
 ];
 
 const STATS = [
