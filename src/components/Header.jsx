@@ -37,7 +37,7 @@ export default function Header() {
 
   return (
     <>
-      <div className="bg-brand-black text-brand-gold-light text-center text-[0.8rem] tracking-wide py-2 px-4">
+      <div className="bg-brand-black text-brand-rose-light text-center text-[0.8rem] tracking-wide py-2 px-4">
         Genuine Kirkland Minoxidil · Ghana-wide Delivery · Order on WhatsApp
       </div>
 
@@ -47,7 +47,7 @@ export default function Header() {
       >
         <div className="max-w-[1180px] mx-auto px-6 flex items-center justify-between gap-5 py-3.5">
           <a href="#home" className="font-serif text-2xl font-bold text-brand-black shrink-0">
-            Afrodev <span className="text-brand-gold">Hair</span>
+            Afrodev <span className="text-brand-rose">Hair</span>
           </a>
 
           <nav
@@ -60,7 +60,7 @@ export default function Header() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="font-medium text-[0.95rem] text-brand-text relative py-1 hover:text-brand-gold transition-colors"
+                className="font-medium text-[0.95rem] text-brand-text relative py-1 hover:text-brand-rose transition-colors"
               >
                 {link.label}
               </a>

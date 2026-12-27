@@ -5,7 +5,7 @@ export default function Products() {
   return (
     <section id="products" className="py-22.5">
       <div className="max-w-[1180px] mx-auto px-6">
-        <p className="text-center uppercase tracking-[0.12em] text-[0.78rem] font-semibold text-brand-gold mb-2.5">
+        <p className="text-center uppercase tracking-[0.12em] text-[0.78rem] font-semibold text-brand-rose mb-2.5">
           Our Products
         </p>
         <h2 className="text-center font-serif text-[clamp(1.8rem,3vw,2.4rem)] text-brand-black mb-3.5">
@@ -26,7 +26,7 @@ export default function Products() {
               className="bg-white rounded-[14px] border border-black/6 shadow-md overflow-hidden flex flex-col transition-all hover:-translate-y-1.5 hover:shadow-xl"
             >
               <div className="h-[220px] flex items-center justify-center bg-white relative overflow-hidden">
-                <span className="absolute top-3 left-3 z-10 bg-brand-gold text-brand-black text-[0.7rem] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full">
+                <span className="absolute top-3 left-3 z-10 bg-brand-rose text-brand-black text-[0.7rem] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full">
                   {p.badge}
                 </span>
                 <img

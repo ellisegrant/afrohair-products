@@ -12,7 +12,7 @@ export default function CtaBanner() {
         </p>
         <WhatsAppLink
           product="general inquiry"
-          className="inline-flex items-center gap-2 px-6.5 py-3.5 rounded-full font-semibold text-[0.95rem] bg-white text-brand-black hover:bg-brand-gold-light transition-all hover:-translate-y-0.5"
+          className="inline-flex items-center gap-2 px-6.5 py-3.5 rounded-full font-semibold text-[0.95rem] bg-white text-brand-black hover:bg-brand-rose-light transition-all hover:-translate-y-0.5"
         >
           Order on WhatsApp
         </WhatsAppLink>

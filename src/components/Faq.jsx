@@ -29,7 +29,7 @@ export default function Faq() {
   return (
     <section id="faq" className="bg-brand-cream-dark py-22.5">
       <div className="max-w-[1180px] mx-auto px-6">
-        <p className="text-center uppercase tracking-[0.12em] text-[0.78rem] font-semibold text-brand-gold mb-2.5">
+        <p className="text-center uppercase tracking-[0.12em] text-[0.78rem] font-semibold text-brand-rose mb-2.5">
           Good to Know
         </p>
         <h2 className="text-center font-serif text-[clamp(1.8rem,3vw,2.4rem)] text-brand-black mb-10">
@@ -47,7 +47,7 @@ export default function Faq() {
                 >
                   {item.q}
                   <span
-                    className={`text-brand-gold text-[1.3rem] transition-transform ${
+                    className={`text-brand-rose text-[1.3rem] transition-transform ${
                       active ? "rotate-45" : ""
                     }`}
                   >

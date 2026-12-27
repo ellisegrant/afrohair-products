@@ -2,14 +2,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-black: #171310;
-  --color-brand-charcoal: #241f1a;
-  --color-brand-gold: #c9972e;
-  --color-brand-gold-light: #e3b85c;
-  --color-brand-cream: #faf5ec;
-  --color-brand-cream-dark: #f0e6d4;
-  --color-brand-muted: #6b6258;
-  --color-brand-text: #2a241f;
+  --color-brand-black: #180f14;
+  --color-brand-charcoal: #2c1420;
+  --color-brand-rose: #c2185b;
+  --color-brand-rose-light: #f2a6c6;
+  --color-brand-cream: #fdf3f6;
+  --color-brand-cream-dark: #f6e2ea;
+  --color-brand-muted: #7d6b75;
+  --color-brand-text: #2a1f26;
   --color-brand-whatsapp: #25d366;
   --color-brand-whatsapp-dark: #1ebe5b;
 

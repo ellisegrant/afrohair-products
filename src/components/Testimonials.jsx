@@ -25,7 +25,7 @@ const TESTIMONIALS = [
 
 function Stars({ count }) {
   return (
-    <div className="text-brand-gold text-sm mb-3" aria-label={`${count} out of 5 stars`}>
+    <div className="text-brand-rose text-sm mb-3" aria-label={`${count} out of 5 stars`}>
       {"★".repeat(count)}
       {"☆".repeat(5 - count)}
     </div>
@@ -36,7 +36,7 @@ export default function Testimonials() {
   return (
     <section className="py-22.5">
       <div className="max-w-[1180px] mx-auto px-6">
-        <p className="text-center uppercase tracking-[0.12em] text-[0.78rem] font-semibold text-brand-gold mb-2.5">
+        <p className="text-center uppercase tracking-[0.12em] text-[0.78rem] font-semibold text-brand-rose mb-2.5">
           Customer Stories
         </p>
         <h2 className="text-center font-serif text-[clamp(1.8rem,3vw,2.4rem)] text-brand-black mb-10">
