@@ -1,4 +1,5 @@
 import WhatsAppLink from "./WhatsAppLink";
+import { CheckIcon } from "./icons";
 import kirklandSolution from "../assets/products/kirkland-minoxidil-solution.jpeg";
 
 export default function Hero() {
@@ -41,9 +42,15 @@ export default function Hero() {
             </WhatsAppLink>
           </div>
           <div className="flex gap-5 flex-wrap text-[0.85rem] text-brand-muted font-medium">
-            <span>✔ 100% Genuine</span>
-            <span>✔ Sealed &amp; Unopened</span>
-            <span>✔ Fast Delivery</span>
+            <span className="inline-flex items-center gap-1.5">
+              <CheckIcon className="w-3.5 h-3.5 text-brand-rose" /> 100% Genuine
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <CheckIcon className="w-3.5 h-3.5 text-brand-rose" /> Sealed &amp; Unopened
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <CheckIcon className="w-3.5 h-3.5 text-brand-rose" /> Fast Delivery
+            </span>
           </div>
         </div>
 
