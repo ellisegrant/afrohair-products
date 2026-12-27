@@ -23,7 +23,7 @@ export default function Hero() {
             with <span className="text-brand-rose">Genuine Kirkland Minoxidil</span>
           </h1>
           <p className="text-brand-muted text-[1.05rem] max-w-[520px] mb-7.5">
-            Afrodev Hair Products brings you 100% authentic, sealed Kirkland
+            AfroRoots Hair Products brings you 100% authentic, sealed Kirkland
             Signature Minoxidil 5% and trusted hair growth essentials —
             sourced genuine, delivered fast, anywhere in Ghana.
           </p>

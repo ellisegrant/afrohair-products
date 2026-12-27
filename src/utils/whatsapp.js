@@ -3,7 +3,7 @@
 export const WHATSAPP_NUMBER = "233000000000";
 
 export function buildWhatsAppLink(productName) {
-  const message = `Hello Afrodev Hair Products! I'd like to order: ${productName}.`;
+  const message = `Hello AfroRoots Hair Products! I'd like to order: ${productName}.`;
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 

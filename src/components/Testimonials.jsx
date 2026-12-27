@@ -18,7 +18,7 @@ const TESTIMONIALS = [
     name: "Efua A.",
     location: "Tema",
     quote:
-      "Genuinely the real Kirkland product, not a diluted knockoff like what I got from a different seller before. Will keep buying from Afrodev.",
+      "Genuinely the real Kirkland product, not a diluted knockoff like what I got from a different seller before. Will keep buying from AfroRoots.",
     rating: 5,
   },
 ];

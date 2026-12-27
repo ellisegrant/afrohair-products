@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="max-w-[1180px] mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7.5 pb-10 border-b border-white/10">
         <div>
           <a href="#home" className="font-serif text-2xl font-bold text-white mb-3.5 inline-block">
-            Afrodev <span className="text-brand-rose">Hair</span>
+            Afro<span className="text-brand-rose">Roots</span>
           </a>
           <p className="text-[0.88rem]">
             Genuine Kirkland Minoxidil and hair growth essentials, delivered across Ghana.
@@ -41,7 +41,7 @@ export default function Footer() {
             </WhatsAppLink>
           </p>
           <p className="text-[0.88rem] mb-2.5">
-            Email: <a href="mailto:orders@afrodevhair.com" className="hover:text-brand-rose-light">orders@afrodevhair.com</a>
+            Email: <a href="mailto:orders@afroroots.com" className="hover:text-brand-rose-light">orders@afroroots.com</a>
           </p>
           <p className="text-[0.88rem] mb-2.5">Based in Accra, Ghana</p>
         </div>
@@ -57,7 +57,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-[1180px] mx-auto px-6 text-center py-5 text-[0.8rem] text-white/50">
-        <p>&copy; {year} Afrodev Hair Products. All rights reserved.</p>
+        <p>&copy; {year} AfroRoots Hair Products. All rights reserved.</p>
       </div>
     </footer>
   );

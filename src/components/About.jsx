@@ -25,10 +25,10 @@ export default function About() {
               About Us
             </p>
             <h2 className="font-serif text-[clamp(1.8rem,3vw,2.4rem)] text-brand-black mb-3.5">
-              Why Afrodev Hair Products?
+              Why AfroRoots Hair Products?
             </h2>
             <p className="text-brand-muted mb-5">
-              We started Afrodev Hair Products to make genuine, effective hair
+              We started AfroRoots Hair Products to make genuine, effective hair
               growth treatments easy to find and trust. Every bottle of
               Kirkland Minoxidil we sell is sourced, checked, and sealed — no
               refills, no fakes.
@@ -56,7 +56,7 @@ export default function About() {
           <div className="rounded-[18px] overflow-hidden shadow-lg aspect-[4/5]">
             <img
               src={naturOil}
-              alt="Afrodev Hair Products customer using a hair growth oil"
+              alt="AfroRoots Hair Products customer using a hair growth oil"
               className="w-full h-full object-cover"
             />
           </div>

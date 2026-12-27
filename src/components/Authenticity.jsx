@@ -29,7 +29,7 @@ export default function Authenticity() {
           <p className="text-white/65">
             Counterfeit and diluted Minoxidil is a real problem in the
             market. Here's exactly how we make sure every bottle you get
-            from Afrodev is the real thing.
+            from AfroRoots is the real thing.
           </p>
         </div>
 

@@ -1,6 +1,6 @@
-# Afrodev Hair Products
+# AfroRoots Hair Products
 
-Website for Afrodev Hair Products — built with React, Vite, and Tailwind CSS.
+Website for AfroRoots Hair Products — built with React, Vite, and Tailwind CSS.
 
 ## Running locally
 

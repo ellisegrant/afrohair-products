@@ -47,7 +47,7 @@ export default function Header() {
       >
         <div className="max-w-[1180px] mx-auto px-6 flex items-center justify-between gap-5 py-3.5">
           <a href="#home" className="font-serif text-2xl font-bold text-brand-black shrink-0">
-            Afrodev <span className="text-brand-rose">Hair</span>
+            Afro<span className="text-brand-rose">Roots</span>
           </a>
 
           <nav
