@@ -25,11 +25,16 @@ export default function Products() {
               key={p.name}
               className="bg-white rounded-[14px] border border-black/6 shadow-md overflow-hidden flex flex-col transition-all hover:-translate-y-1.5 hover:shadow-xl"
             >
-              <div className="h-[170px] flex items-center justify-center bg-gradient-to-br from-brand-cream-dark to-brand-cream relative">
-                <span className="absolute top-3 left-3 bg-brand-gold text-brand-black text-[0.7rem] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full">
+              <div className="h-[220px] flex items-center justify-center bg-white relative overflow-hidden">
+                <span className="absolute top-3 left-3 z-10 bg-brand-gold text-brand-black text-[0.7rem] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full">
                   {p.badge}
                 </span>
-                <span className="text-5xl">{p.icon}</span>
+                <img
+                  src={p.image}
+                  alt={p.name}
+                  loading="lazy"
+                  className="w-full h-full object-contain p-4"
+                />
               </div>
               <div className="px-5.5 pt-5 pb-6 flex flex-col flex-1">
                 <h3 className="font-serif text-[1.2rem] text-brand-black mb-1.5">{p.name}</h3>

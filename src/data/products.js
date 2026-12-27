@@ -1,35 +1,94 @@
 // TODO: edit your product catalog here. Add/remove/change items freely.
+import kirklandSolution from "../assets/products/kirkland-minoxidil-solution.jpeg";
+import kirklandFoam from "../assets/products/kirkland-minoxidil-foam.jpeg";
+import rogaineFoam from "../assets/products/rogaine-minoxidil-foam.jpeg";
+import dermaRoller from "../assets/products/derma-roller.jpeg";
+import mielleOil from "../assets/products/mielle-rosemary-mint-oil.jpeg";
+import mielleSet from "../assets/products/mielle-rosemary-mint-set.jpeg";
+import sunnyIsleCastorOil from "../assets/products/sunny-isle-castor-oil.jpeg";
+import naturOil from "../assets/products/natur-oil-hair-growth-oil.jpeg";
+import gummyVitamin from "../assets/products/gummmy-hair-vitamin.jpeg";
+import batanaOil from "../assets/products/hotana-batana-oil.jpeg";
+
 export const PRODUCTS = [
   {
-    name: "Kirkland Minoxidil 5% — 1 Bottle",
-    desc: "A single 60ml bottle of genuine Kirkland Signature Minoxidil 5% hair regrowth treatment.",
+    name: "Kirkland Minoxidil 5% Solution",
+    desc: "Genuine Kirkland Signature Minoxidil 5% topical solution, unscented, for hair regrowth.",
     price: "GHS 180",
-    note: "1 month supply",
-    icon: "🧴",
+    note: "60ml · 1 month supply",
+    image: kirklandSolution,
     badge: "Starter",
   },
   {
-    name: "Kirkland Minoxidil 5% — 3 Month Kit",
-    desc: "Three bottles of Kirkland Minoxidil 5%, our most popular kit for consistent regrowth results.",
-    price: "GHS 480",
-    note: "3 month supply",
-    icon: "📦",
+    name: "Kirkland Minoxidil 5% Foam",
+    desc: "Easy-to-use Kirkland Signature Minoxidil 5% foam, two cans for consistent daily application.",
+    price: "GHS 340",
+    note: "2 cans · 2 month supply",
+    image: kirklandFoam,
     badge: "Best Seller",
   },
   {
-    name: "Kirkland Minoxidil 5% — 6 Month Kit",
-    desc: "Six bottles of genuine Kirkland Minoxidil 5% — the full recommended course for visible regrowth.",
-    price: "GHS 900",
-    note: "6 month supply",
-    icon: "🗃️",
-    badge: "Best Value",
+    name: "Men's Rogaine 5% Minoxidil Foam",
+    desc: "Dermatologist-recommended Rogaine foam treatment, three cans for a full course.",
+    price: "GHS 480",
+    note: "3 cans · 3 month supply",
+    image: rogaineFoam,
+    badge: "Premium",
   },
   {
     name: "Derma Roller 0.5mm",
-    desc: "Micro-needling roller to boost scalp absorption and circulation alongside your Minoxidil routine.",
+    desc: "540-needle micro-needling roller to boost scalp absorption and circulation alongside your treatment.",
     price: "GHS 60",
     note: "Add-on",
-    icon: "🪮",
+    image: dermaRoller,
     badge: "Add-on",
+  },
+  {
+    name: "Mielle Rosemary Mint Scalp & Hair Oil",
+    desc: "Rosemary mint strengthening oil infused with biotin — for daily use, scalp treatment, and split end care.",
+    price: "GHS 120",
+    note: "2 fl oz (59ml)",
+    image: mielleOil,
+    badge: "Hair Care",
+  },
+  {
+    name: "Mielle Rosemary Mint Full Set",
+    desc: "The complete Rosemary Mint line — shampoo, conditioner, styling creme, scalp oil, and strengthening masque.",
+    price: "GHS 450",
+    note: "5-piece set",
+    image: mielleSet,
+    badge: "Best Value",
+  },
+  {
+    name: "Sunny Isle Jamaican Black Castor Oil",
+    desc: "The original authentic Jamaican black castor oil, for replenishing and rejuvenating hair and scalp.",
+    price: "GHS 150",
+    note: "236ml (8 fl oz)",
+    image: sunnyIsleCastorOil,
+    badge: "Hair Care",
+  },
+  {
+    name: "Natur Oil Hair Growth Oil",
+    desc: "Lightweight hair growth oil that seals in moisture, prevents breakage, and stimulates growth.",
+    price: "GHS 90",
+    note: "2 oz (60ml)",
+    image: naturOil,
+    badge: "Hair Care",
+  },
+  {
+    name: "Gummmy Hair Vitamin",
+    desc: "Hair and nail gummy vitamins infused with collagen and biotin to support healthy growth from within.",
+    price: "GHS 130",
+    note: "180g · 60 gummies",
+    image: gummyVitamin,
+    badge: "Supplement",
+  },
+  {
+    name: "Hotana Batana Oil",
+    desc: "100% unrefined Honduran batana oil for thicker, fuller, and healthier hair.",
+    price: "GHS 160",
+    note: "118ml (4 fl oz)",
+    image: batanaOil,
+    badge: "Hair Care",
   },
 ];

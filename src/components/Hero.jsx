@@ -1,4 +1,5 @@
 import WhatsAppLink from "./WhatsAppLink";
+import kirklandSolution from "../assets/products/kirkland-minoxidil-solution.jpeg";
 
 export default function Hero() {
   return (
@@ -46,23 +47,15 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="flex justify-center order-first md:order-last" aria-hidden="true">
+        <div className="flex justify-center order-first md:order-last">
           <div className="relative w-full max-w-[340px] aspect-3/4 flex items-center justify-center">
             <div className="absolute -inset-5 blur-md bg-[radial-gradient(circle,rgba(201,151,46,0.25),transparent_70%)]" />
-            <div className="relative w-[210px] h-full mx-auto flex flex-col items-center justify-end">
-              <div className="w-[70px] h-[34px] bg-gradient-to-b from-brand-charcoal to-brand-black rounded-t-lg rounded-b-sm -mb-1 z-10 shadow-md" />
-              <div className="w-full flex-1 bg-gradient-to-br from-white to-[#f3ede1] border border-black/8 rounded-t-[10px] rounded-b-[22px] shadow-xl flex flex-col items-center justify-center text-center p-6 gap-0.5">
-                <p className="font-bold tracking-[0.15em] text-[0.95rem] text-brand-black m-0">
-                  KIRKLAND
-                </p>
-                <p className="text-[0.65rem] tracking-[0.2em] text-brand-muted mb-2.5">
-                  SIGNATURE
-                </p>
-                <div className="w-[50px] h-0.5 bg-brand-gold my-1.5" />
-                <p className="font-serif text-[1.4rem] text-brand-black m-0">Minoxidil</p>
-                <p className="text-[2.2rem] font-bold text-brand-gold m-0 leading-none">5%</p>
-                <p className="text-[0.7rem] text-brand-muted mt-2.5">Hair Regrowth Treatment</p>
-              </div>
+            <div className="relative w-full h-full bg-white border border-black/8 rounded-[22px] shadow-xl flex items-center justify-center p-8">
+              <img
+                src={kirklandSolution}
+                alt="Kirkland Signature Minoxidil 5% bottle"
+                className="w-full h-full object-contain"
+              />
             </div>
           </div>
         </div>
